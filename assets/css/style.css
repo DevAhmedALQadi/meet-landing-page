@@ -1,0 +1,280 @@
+body{
+    margin: 0;
+    font-family: "Red Hat Display", sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+.meet {
+width: 100%;
+height: 100%;
+}
+.download {
+    margin-top: 30px;
+}
+.container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+.meet {
+    background-image: url(../desktop/image-hero-right.png), url(../desktop/image-hero-left.png);
+    background-repeat: no-repeat;
+    background-position: top left -20px, top right -20px;
+}
+.meet {
+    margin: 80px auto auto auto;
+}
+.download {
+    margin-top: 30px;
+}
+
+.meet .hero {
+text-align: center;
+margin: 64px auto;
+    padding-bottom: 170px;
+}
+
+.meet .hero .logo {
+width: 118px;
+
+}
+.meet .hero h1 {
+font-size: 64px;
+line-height: 110%;
+color: #28283D;
+font-weight: 900;
+}
+.meet .hero .info {
+  margin: 32px;
+}
+button {
+border-radius: 29px;
+padding: 16px 42px;
+color: #fff;
+border: none;
+}
+.meet .hero .down {
+font-size: 16px;
+line-height: 150%;
+background-color:#4D96A9 ;
+
+}
+
+.meet .hero .down span {
+color: #8FE3F9;
+
+}
+.meet .hero .what {
+font-size: 16px;
+line-height: 150%;
+margin-left: 17px;
+background-color: #855FB1;
+}
+.meet .hero p {
+  color: #87879D;
+  line-height: 150%;
+  font-size: 18px;
+  width: 448.3px;
+  margin: 32px auto ;
+}
+.meet .images {
+display: flex;
+position: relative;
+gap: 32px;
+margin: 64px auto;
+}
+.meet .images img {
+  max-width: 100%;
+  width: 256px;
+  border-radius: 10px;
+  
+}
+.meet .images span{
+  top: -53%;
+}
+.meet .images span ::before{
+  
+}
+.meet .info {
+  text-align: center;
+}
+.meet .info h3{
+line-height: 110%;
+color:#4D96A9;
+letter-spacing: 4px;
+font-size: 16px;
+
+}
+.meet .info h2{
+line-height: 110%;
+color:#28283D;
+width:445px ;
+margin: 32px auto;
+
+font-size: 40px;
+}
+.meet .info p{
+line-height: 150%;
+color:#87879D;
+width: 544px;
+font-size: 18px;
+margin: 0 auto;
+}
+.footer {
+  position: relative;
+background-image: linear-gradient(180deg, #4d96a9cc 0%, #4d96a9cc 100%), url(../desktop/image-footer.jpg) !important;
+
+width: 100%;
+height: 312px;
+color: #fff;
+margin: 120px  auto 0 auto;
+
+
+}
+.footer .container {
+  height: 312px;
+display: flex;
+align-items: center;
+gap: 20px;
+justify-content: space-around;
+}
+ .two {
+ position: absolute;
+    width: 56px;
+    height: 56px;
+    background: #fff;
+    color: #87879D;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    left: 50%;
+    transform: translatex(-50%);
+    top: -30px;
+    border: 1px solid #D1D1DF;
+}
+ .two::before {
+    position: absolute;
+    content: "";
+    width: 1px;
+    height: 80px;
+    background: #D1D1DF;
+    top: -148%;
+}
+.footer h2{
+  line-height: 110%;
+color:#fff;
+width:445px ;
+margin: 40px auto;
+}
+.footer p{
+  line-height: 150%;
+color:#fff;
+width: 355px;
+font-size: 18px;
+}
+
+.footer button{
+  width: 193px;
+ padding: 16px 26px;
+  font-size: 16px;
+  line-height: 150%;
+  background-color: #855FB1;
+}
+.footer button span {
+  color: D9B8FF;
+}
+@media (max-width:768px) {
+  .meet .images {
+
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+  }
+  .footer .container {
+    gap: 0;
+    padding-bottom: 20px;
+    flex-direction: column;
+   
+}
+ .meet .images img {
+  width: 100%;
+ }
+ .meet .hero h1 {
+  font-size: 40px;
+  width: 100%;
+ }
+ .meet .hero {
+  text-align: center;
+ }
+ .meet .hero p {
+  width: 100%;
+  font-size: 16px;
+ }
+ .meet .info h2{
+  font-size: 32px;
+width: 100%;
+ }
+ .meet .info p {
+width: 100%;
+font-size: 16px;
+ }
+ .footer {
+  background-image: linear-gradient(180deg, #4d96a9cc 0%, #4d96a9cc 100%), url(../mobile/image-footer.jpg) !important;
+
+ }
+ .meet .hero .down {
+    margin: 25px;
+}
+.meet .hero .what {
+    margin: 0 auto;
+}
+.meet .images span {
+        top: -8%;
+    }
+    .meet {
+    background-image: url(../tablet/image-hero.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+            background-position: center 63px;
+}
+.heros {
+    margin-top: 360px;
+}
+ 
+
+
+
+}
+
